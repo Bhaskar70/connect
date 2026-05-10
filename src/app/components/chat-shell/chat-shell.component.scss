@@ -1,0 +1,30 @@
+.chat-layout {
+  display: grid;
+  grid-template-rows: 70px 1fr; 
+  height: 100vh;
+  background-color: var(--bg-main); // Uses global variable
+
+  .top-nav {
+    background-color: var(--bg-navbar);
+    border-bottom: 1px solid var(--border-color);
+  }
+
+  .main-content {
+    display: grid;
+    grid-template-columns: 350px 1fr 350px;
+
+    .chat-sidebar {
+      background-color: var(--bg-sidebar);
+      border-right: 1px solid var(--border-color);
+    }
+
+    .chat-window {
+      background-color: var(--bg-main);
+    }
+
+    .profile-sidebar {
+      background-color: var(--bg-profile);
+      border-left: 1px solid var(--border-color);
+    }
+  }
+}

@@ -1,1 +1,28 @@
-/* You can add global styles to this file, and also import other style files */
+/* Remove the tilde (~) */
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+// Default Light Mode (image_0f1577.png)
+:root {
+  --bg-main: #f5f7fb;
+  --bg-sidebar: #ffffff;
+  --bg-navbar: #ffffff;
+  --bg-profile: #ffffff;
+  --bg-chat-bubble-me: #7269ef;
+  --bg-chat-bubble-other: #e6ebf5;
+  --text-main: #495057;
+  --text-muted: #7a7f9a;
+  --border-color: #f0f2f7;
+}
+
+// Dark Mode (image_856f80.jpg)
+[data-theme='dark'] {
+  --bg-main: #0b1426;       // Deep blue chat area
+  --bg-sidebar: #151f33;    // Darker sidebar
+  --bg-navbar: #0b1426;     // Match main or slightly darker
+  --bg-profile: #151f33;    // Profile panel
+  --bg-chat-bubble-me: #7269ef;
+  --bg-chat-bubble-other: #212529;
+  --text-main: #eff2f7;
+  --text-muted: #a6b0cf;
+  --border-color: #262e35;
+}

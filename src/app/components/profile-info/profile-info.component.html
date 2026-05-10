@@ -1,0 +1,25 @@
+<div class="profile-container">
+    <div class="user-details">
+        <div>
+            <img src="images/image.png" alt="">
+        </div>
+        <p>Virat Kohli</p>
+    </div>
+    <div class="mode-toggle">
+        <span>Dark Mode</span>
+        <div class="radio-group">
+            <input id="modeOn" type="radio" (click)="toggleTheme(true)" name="darkmode" value="on"/>
+            <label for="modeOn">On</label>
+            <input id="modeOff" (click)="toggleTheme(false)" type="radio" name="darkmode" value="off"/>
+            <label for="modeOff">Off</label>
+        </div>
+    </div>
+    <div class="profile-options">
+        <p>Profile</p>
+        <p>Settings</p>
+        <p>Change Password</p>
+    </div>
+    <div>
+        <p>Logout</p>
+    </div>
+</div>

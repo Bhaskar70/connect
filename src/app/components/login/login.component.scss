@@ -1,0 +1,102 @@
+$bg-dark: #0b1426;
+$card-dark: #151f33;
+$primary-blue: #2563eb;
+$text-muted: #8a99af;
+$border-color: #243149;
+
+.login-page {
+    display: grid;
+    place-items: center;
+    min-height: calc(100vh - 20px);
+    background-color: $bg-dark;
+    font-family: 'Inter', sans-serif;
+    color: white;
+
+    .login-wrapper {
+        display: grid;
+        gap: 1.5rem; // This controls the gap between header/form/footer
+        width: 100%;
+        justify-items: center;
+
+        .card-header {
+            display: grid;
+            justify-items: center;
+            gap: 0.5rem;
+
+            h1 {
+                font-size: 1.5rem;
+                margin: 0;
+            }
+        }
+
+        .login-form {
+            display: grid;
+            gap: 2rem;
+            width: 70%;
+            max-width: 450px;
+            padding: 2.5rem;
+            background-color: $card-dark;
+            border-radius: 8px;
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+
+
+            h2 {
+                font-size: 1.25rem;
+                margin-bottom: 0.5rem;
+            }
+
+            .input-group {
+                display: grid;
+                gap: 0.5rem;
+
+                .label-row {
+                    display: flex;
+                    justify-content: space-between;
+                    font-size: 0.85rem;
+                }
+
+                input {
+                    background: #1c2841;
+                    border: 1px solid $border-color;
+                    padding: 0.75rem 1rem;
+                    border-radius: 6px;
+                    color: white;
+
+                    &:focus {
+                        outline: 1px solid $primary-blue;
+                    }
+                }
+            }
+
+            .btn-login {
+                background: $primary-blue;
+                color: white;
+                border: none;
+                padding: 0.8rem;
+                border-radius: 6px;
+                font-weight: 600;
+                cursor: pointer;
+                transition: opacity 0.2s;
+
+                &:hover {
+                    opacity: 0.9;
+                }
+            }
+
+
+
+        }
+
+        .card-footer {
+            text-align: center;
+            font-size: 0.9rem;
+            color: $text-muted;
+
+            a {
+                color: $primary-blue;
+                text-decoration: none;
+            }
+        }
+    }
+
+}

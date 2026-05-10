@@ -1,0 +1,24 @@
+.sidenav-container {
+    .filter-section {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .search-field {
+        position: relative;
+        i {
+            position: absolute;
+            top:10px;
+            left: 20px;
+        }
+        input {
+            padding: 10px;
+            width: 89%;
+            border-radius: 30px;
+            outline: none;
+            border: none;
+
+        }
+    }
+}
